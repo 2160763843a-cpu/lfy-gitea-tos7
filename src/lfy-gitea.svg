@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Original community package icon for lfy-gitea (TerraMaster TOS 7).
+  Geometric Git branch graph emblem with community container badge.
+  Independent original artwork; not affiliated with the Gitea project.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Gitea Community Package">
+  <circle cx="240" cy="240" r="188" fill="#EA580C" fill-opacity="0.12" stroke="#EA580C" stroke-width="18"/>
+  <circle cx="240" cy="240" r="158" fill="none" stroke="#FB923C" stroke-opacity="0.38" stroke-width="4" stroke-dasharray="12 10"/>
+  <line x1="184" y1="146" x2="184" y2="334" stroke="#EA580C" stroke-width="22" stroke-linecap="round"/>
+  <path d="M184 316 C184 248 304 268 304 196" fill="none" stroke="#F97316" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="184" cy="146" r="30" fill="#FFF7ED" stroke="#EA580C" stroke-width="16"/>
+  <circle cx="184" cy="334" r="30" fill="#FFF7ED" stroke="#EA580C" stroke-width="16"/>
+  <circle cx="304" cy="188" r="30" fill="#FFF7ED" stroke="#F97316" stroke-width="16"/>
+  <g transform="translate(392 392)">
+    <circle cx="0" cy="0" r="68" fill="#C2410C" stroke="#FFF7ED" stroke-width="10"/>
+    <path d="M0 -34 L30 -17 L0 0 L-30 -17 Z" fill="#FFEDD5"/>
+    <path d="M-30 -17 L0 0 L0 34 L-30 17 Z" fill="#FDBA74"/>
+    <path d="M30 -17 L0 0 L0 34 L30 17 Z" fill="#FB923C"/>
+  </g>
+</svg>

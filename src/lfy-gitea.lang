@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Gitea（社区打包版）"
+auth = "LFY"
+descript = "轻量级自托管 Git 代码托管与协作服务，支持代码仓库、工单（Issues）、拉取请求（Pull Requests）、CI/Actions、软件包仓库与内置 SQLite 数据库，所有代码与数据均保存在您的本地 NAS 中。本应用由第三方开发者基于开源项目 Gitea（MIT 许可证）打包，非官方出品。上游项目：https://github.com/go-gitea/gitea"
+release_note = "1. 首次发布 29.0.0，原样引用官方 Docker Hub 多架构无根镜像 gitea/gitea:29.0.0-rootless（支持 x86_64 / aarch64）。</br>2. 默认以非 root 用户（UID/GID 1000:1000）运行，数据（./data）与配置（./config）双目录持久化，映射 Web 端口 13000 与内置 SSH 端口 12222，内置 /api/healthz 健康检查。"
+important = "需先在 TOS 应用中心安装并启用 DockerEngine。默认通过端口 13000 访问 Web 界面（独立应用认证），并开放可选 Git SSH 端口 12222；首次访问请完成初始化安装向导并创建管理员账号。如需公网访问，建议配置 HTTPS 反向代理。"
+
+[zh-hk]
+name = "Gitea（社群打包版）"
+auth = "LFY"
+descript = "輕量級自託管 Git 程式碼託管與協作服務，支援程式碼儲存庫、議題（Issues）、合併請求（Pull Requests）、CI/Actions、套件儲存庫與內建 SQLite 資料庫，所有程式碼與資料均儲存在您的本地 NAS 中。本應用由第三方開發者基於開源專案 Gitea（MIT 授權條款）打包，非官方出品。上游專案：https://github.com/go-gitea/gitea"
+release_note = "1. 首次發佈 29.0.0，原樣引用官方 Docker Hub 多架構無根映像 gitea/gitea:29.0.0-rootless（支援 x86_64 / aarch64）。</br>2. 預設以非 root 使用者（UID/GID 1000:1000）執行，資料（./data）與設定（./config）雙目錄持久化，對應 Web 連接埠 13000 與內建 SSH 連接埠 12222，內建 /api/healthz 健康檢查。"
+important = "需先在 TOS 應用中心安裝並啟用 DockerEngine。預設透過連接埠 13000 存取 Web 介面（獨立應用認證），並開放可選 Git SSH 連接埠 12222；首次存取請完成初始化安裝精靈並建立管理員帳號。如需公網存取，建議設定 HTTPS 反向代理。"
+
+[en-us]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[ko-kr]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[ja-jp]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[de-de]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[fr-fr]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[it-it]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[es-es]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[hu-hu]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[pl-pl]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[tr-tr]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[ru-ru]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[pt-pt]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[cs-cz]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[da-dk]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[nl-nl]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[nb-no]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[sv-se]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[el-gr]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[ro-ro]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[th-th]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[vi-vn]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[id-id]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[ar-sa]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."
+
+[he-il]
+name = "Gitea (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted Git service with repositories, issues, pull requests, CI/Actions, package registries, and built-in SQLite storage, keeping all code and data on your local NAS. Unofficial third-party package based on the open-source Gitea project (MIT License). Upstream: https://github.com/go-gitea/gitea"
+release_note = "1. Initial release 29.0.0, unmodified packaging of the official Docker Hub multi-arch rootless image gitea/gitea:29.0.0-rootless (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent ./data and ./config storage, Web port 13000, built-in SSH port 12222, and /api/healthz healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Web UI is exposed on port 13000 (with Gitea's own authentication) and optional Git SSH on port 12222. Complete the initial setup wizard on first visit to create the administrator account. Configure an HTTPS reverse proxy for public access."

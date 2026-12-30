@@ -1,0 +1,80 @@
+================================================================================
+TerraMaster TOS 7 Packaging Files License (MIT License)
+================================================================================
+
+Copyright (c) 2026 LFY
+
+Applies to the TerraMaster TOS 7 packaging configuration, scripts, original
+vector icon, localization file, and documentation in this repository
+(lfy-gitea/src/config.ini, lfy-gitea/src/docker-compose.yml,
+lfy-gitea/src/lfy-gitea.lang, lfy-gitea/src/lfy-gitea.svg,
+lfy-gitea/build.sh, and lfy-gitea/README.md).
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+Upstream Software & Unmodified Redistribution Notice (MIT License)
+================================================================================
+
+This TerraMaster TOS 7 Docker application package (App ID: lfy-gitea) is an
+unofficial third-party community package maintained by LFY. It is NOT an
+official release from or endorsed by the Gitea project maintainers.
+
+Upstream Software: Gitea
+Upstream Copyright:
+  Copyright (c) 2016 The Gitea Authors
+  Copyright (c) 2015 The Gogs Authors
+Upstream Repository: https://github.com/go-gitea/gitea
+Upstream Documentation: https://docs.gitea.com
+Upstream License: MIT License
+Official Docker Hub Image: gitea/gitea:29.0.0-rootless
+  (https://hub.docker.com/r/gitea/gitea)
+
+Unmodified Redistribution Statement:
+This package redistributes upstream Gitea strictly unmodified and exclusively
+by referencing the official Docker Hub rootless container image
+gitea/gitea:29.0.0-rootless in docker-compose.yml. No upstream Gitea source
+code or binary artifacts are modified, recompiled, or bundled inside the TOS 7
+.tar.gz distribution archives.
+
+Below is the complete, verbatim upstream MIT License text copied from
+upstream Gitea (LICENSE, tag v29.0.0):
+
+================================================================================
+
+Copyright (c) 2016 The Gitea Authors
+Copyright (c) 2015 The Gogs Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
