@@ -150,3 +150,12 @@ measures, third-party sharing, deletion channel):
 https://github.com/2160763843a-cpu/lfy-gitea-tos7/blob/main/PRIVACY.md
 
 Third-party API disclosure: No third-party APIs are called by default. Git push/pull/mirror operations connect only to remotes you configure.
+
+## 审核整改说明（清单 TOS-APP-CL-20261231-01）
+
+2027-01-01 收到 x86_64 有条件批准（已上架）审核结果，整改项 C10/C2/C3–C6/S11，另注手动安装未完成（在线安装与启动正常）。逐项说明：
+
+- C10/C2：源码仓库公开，README 完整；上游 MIT 许可证全文见 LICENSE，应用名为 Gitea (Community)，图标自绘，与上游无隶属关系。
+- C3/C4/C5/C6：隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-gitea-tos7/blob/main/PRIVACY.md），覆盖保存期、用户权利、安全措施、第三方共享与删除渠道；默认不向第三方上传数据，Git push/pull/镜像仅连接用户自行配置的远端，实际行为与声明一致。
+- S11：容器以非 root `1000:1000` 运行（官方 rootless 镜像），无 privileged、无 host 网络，数据目录为相对 bind mount 并归该用户所有。
+- 手动安装：在线安装与启动已由审核确认正常；打开路径为 `http://${ip}:13000` 根路径（Gitea Web UI / 首次安装向导）。下一版本提交时将复查手动安装路径并在提交备注中说明；如手动安装仍受验证工具影响，请以在线安装结果为准。
